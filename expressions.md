@@ -134,4 +134,4 @@ column names, e.g. a column created as `Unit Price` has the internal name `Unit_
 
 To see the real names, run **List rows present in a table** and look at the keys in the raw outputs.
 
-📎 LinkedIn post: _link coming soon_
+📎 LinkedIn post: https://www.linkedin.com/feed/update/urn:li:share:7532992061365600257/
