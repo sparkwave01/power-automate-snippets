@@ -18,6 +18,7 @@ screenshots you need to rebuild the example in your own flow. Shorter one-expres
 | 007 | [A short ID in a file name](expressions.md#007-a-short-id-in-a-file-name) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7528971487584604160/) |
 | 008 | [Tag a folder once: folder tags synced to files](008-folder-auto-tagging/) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7531332486388269056/) |
 | 009 | [Excel column names and _x0023_](expressions.md#009-excel-column-names-and-x0023) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7532992061365600257/) |
+| 010 | [Who has the file open?](expressions.md#010-who-has-the-file-open) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7535695624164425728/) |
 | 011 | [Locked files: a latest-only retry list](011-locked-file-retry-queue/) | _link coming soon_ |
 
 Follow along on LinkedIn for new tips.
