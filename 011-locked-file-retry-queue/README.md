@@ -46,4 +46,4 @@ hourly retry can't bring back older values.
   *Enforce unique values* on FileID and turn a failed insert into an update, or keep only the newest row per file in
   the hourly flow.
 
-📎 LinkedIn post: _link coming soon_
+📎 LinkedIn post: https://www.linkedin.com/feed/update/urn:li:share:7538406250519236608/
