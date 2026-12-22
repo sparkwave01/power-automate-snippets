@@ -20,5 +20,6 @@ screenshots you need to rebuild the example in your own flow. Shorter one-expres
 | 009 | [Excel column names and _x0023_](expressions.md#009-excel-column-names-and-x0023) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7532992061365600257/) |
 | 010 | [Who has the file open?](expressions.md#010-who-has-the-file-open) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7535695624164425728/) |
 | 011 | [Locked files: a latest-only retry list](011-locked-file-retry-queue/) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538406250519236608/) |
+| 012 | [012: A Condition that is sometimes wrong inside Apply to each](012-apply-to-each-concurrency-variables/) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540980013668503552/) |
 
 Follow along on LinkedIn for new tips.
