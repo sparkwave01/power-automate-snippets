@@ -21,5 +21,6 @@ screenshots you need to rebuild the example in your own flow. Shorter one-expres
 | 010 | [Who has the file open?](expressions.md#010-who-has-the-file-open) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7535695624164425728/) |
 | 011 | [Locked files: a latest-only retry list](011-locked-file-retry-queue/) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538406250519236608/) |
 | 012 | [012: A Condition that is sometimes wrong inside Apply to each](012-apply-to-each-concurrency-variables/) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540980013668503552/) |
+| 013 | [Link to the failed run](expressions.md#013-link-to-the-failed-run) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543467721414606849/) |
 
 Follow along on LinkedIn for new tips.

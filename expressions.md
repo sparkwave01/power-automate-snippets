@@ -165,3 +165,30 @@ if(endsWith(first(split(last(split(coalesce(body('Update_file_properties')?['mes
 Works for any email domain. Splitting on `@yourdomain.com` instead only works for one domain.
 
 📎 LinkedIn post: https://www.linkedin.com/feed/update/urn:li:share:7535695624164425728/
+
+## 013: Link to the failed run
+
+Run ID only:
+```
+workflow()?['run']?['name']
+```
+
+Full link, for a failure email or Teams message:
+```
+concat('https://make.powerautomate.com/environments/', workflow()?['tags']?['environmentName'], '/flows/', workflow()?['name'], '/runs/', workflow()?['run']?['name'])
+```
+
+Run it once and check that the link opens before you rely on it. If your flow is in a solution and the link doesn't work,
+try `/solutions/~preferred/flows/` instead of `/flows/` (reported by other makers, I haven't tested it).
+
+Put these next to it as text, so the message still helps when the link doesn't open:
+
+| Value | Expression |
+|---|---|
+| Flow name | type it in as text |
+| Time (change the time zone) | `convertTimeZone(utcNow(), 'UTC', 'Eastern Standard Time', 'yyyy-MM-dd HH:mm')` |
+| Error message | see [002: Try/Catch](002-try-catch-scope/) |
+
+Limits of the link: run history is kept for 28 days by default, and people with run-only permission can't see it.
+
+📎 LinkedIn post: https://www.linkedin.com/feed/update/urn:li:share:7543467721414606849/
